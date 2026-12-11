@@ -21,3 +21,6 @@ header nav .button{gap:10px;white-space:nowrap}
 
 /* Approved C4 identity; preserve supplied artwork proportions and font. */
 .brand{font-family:var(--font-display);font-weight:600;letter-spacing:-.01em;color:var(--brand-pine);gap:10px}.brand-dot{color:var(--brand-terracotta);margin-left:-9px}h1,h2{letter-spacing:-.035em}.prose h2{font-family:var(--font-display)}
+
+/* Phones: keep the page links on one row so the headline stays in the first screen. The hero button repeats "Start here". */
+@media(max-width:700px){header nav{display:flex;flex-wrap:wrap;gap:0 18px;justify-content:flex-start}header nav a{padding:0}header nav .button{display:none}}
