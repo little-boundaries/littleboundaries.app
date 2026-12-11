@@ -20,4 +20,4 @@ Authored by David Marcantonio.
 
 ## App safety directory
 
-`app-parental-controls.htm` links to official parent setup resources. Review each service’s current guide before changing its summary; age, region, and eligibility vary. Update the visible review date only after reviewing the resources. `app-safety.css` styles the directory and homepage next-step section.
+`app-parental-controls.htm` links to official parent setup resources. Review each service’s current guide before changing its summary; age, region, and eligibility vary. Update the visible review date only after reviewing the resources. `app-safety.css` styles the directory.
