@@ -12,7 +12,7 @@ Edit the HTML and CSS, review changes, and push to main to publish an update. Up
 
 The site contains no visitor analytics or forms. GitHub Pages logs visitors’ IP addresses for security; see privacy.htm and GitHub’s privacy statement. For project questions or website issues, use this repository’s issues. Issues are public: never post private family or device details. App code publication is planned separately; its repository remains private during development.
 
-Authored by David Marcantonio with ChatGPT.
+Authored by David Marcantonio.
 
 ## Working with Claude Code
 
