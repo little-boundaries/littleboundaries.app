@@ -14,6 +14,10 @@ The site contains no visitor analytics or forms. GitHub Pages logs visitors’ I
 
 Authored by David Marcantonio with ChatGPT.
 
+## Working with Claude Code
+
+`CLAUDE.md` holds the project rules Claude Code loads automatically, and `.claude/settings.json` holds shared permissions. Run `python3 scripts/check-site.py` before opening a pull request; it checks local links, the sitemap, and that no executable script or third-party asset was added.
+
 ## App safety directory
 
 `app-parental-controls.htm` links to official parent setup resources. Review each service’s current guide before changing its summary; age, region, and eligibility vary. Update the visible review date only after reviewing the resources. `app-safety.css` styles the directory and homepage next-step section.
