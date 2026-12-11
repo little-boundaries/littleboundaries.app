@@ -20,6 +20,8 @@ Related repositories: `little-boundaries/releases` (Sparkle appcast and notarize
 - CSS loads in this order: `brand.css` (fonts, identity tokens), `styles.css` (everything else, minified, later rules override earlier ones), then `app-safety.css` on the pages that use it.
 - Stylesheets and icons carry a cache-busting query (`?v=c4-1`, `?v=1`). Bump it in every page when the file changes, because browsers and the GitHub Pages CDN cache the old copy.
 - HTML is stored minified with long lines. Match the existing style and make targeted edits instead of reformatting whole files, so diffs stay reviewable.
+- `scripts/create-checklist.py` regenerates `family-setup-checklist.pdf`. It needs `reportlab` and `pypdf`, which are not installed by default; install them in a virtual environment, never as a site dependency.
+- `notes/` holds the DNS and publication record and the pre-launch search plan. Background only.
 - `scripts/render-social-preview.swift` regenerates the social image. It needs macOS (AppKit) and the Fraunces TTF files, which are not in this repository.
 
 ## Changing content
